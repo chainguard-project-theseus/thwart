@@ -41,6 +41,14 @@
   </dependencies>
 
   <build>
+    <!-- Declares the shaded attoparser by its Maven coordinate, which its own jar omits, so SBOM
+         scanners list it. -->
+    <resources>
+      <resource>
+        <directory>src/main/resources-filtered</directory>
+        <filtering>true</filtering>
+      </resource>
+    </resources>
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
