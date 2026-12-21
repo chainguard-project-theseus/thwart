@@ -8,7 +8,9 @@ accepts, rule by rule, is [docs/context-model.md](docs/context-model.md).
 
 ## Reporting a vulnerability
 
-Don't open a public issue. Email security@chainguard.dev.
+Please don't open a public issue. Select **Report a vulnerability** on this repository's
+[Security tab](https://github.com/chainguard-project-theseus/thwart/security/advisories/new),
+or email security@chainguard.dev.
 
 ## Summary
 
